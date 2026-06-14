@@ -1,0 +1,49 @@
+    1  sudo fdisk -l
+    2  df -h
+    3  sudo fdisk -l
+    4  sudo fdisk /dev/sdd
+    5  free
+    6  free -h
+    7  sudo mkswap /dev/sdd1
+    8  free -h
+    9  sudo swapon /dev/sdd1
+   10  free -h
+   11  swapon -s
+   12  sudo fdisk -l
+   13  sudo fdisk /dev/sdc
+   14  fdisk
+   15  sudo fdisk -l
+   16  sudo fdisk /dev/sdc
+   17  sudo wipefs -a /dev/sdc1
+   18  sudo pvcreate /dev/sdd2 /dev/sdd3 /dev/sdd5 /dev/sdd6 /dev/sdc1 /dev/sdc2
+   19  pvs
+   20  sudo pvs
+   21  sudo vgcreate vg_datos /dev/sdc1 /dev/sdd2
+   22  vgs
+   23  sudo vgs
+   24  sudo pvs
+   25  sidp vgcreate vg_web /dev/sdc2
+   26  sudo vgcreate vg_web /dev/sdc2
+   27  sudo pvs
+   28  sudo lvcreate -L 1g vg_web -n lv_web1
+   29  sudo lvcreate -L 512M vg_web -n lv_web2
+   30  sudo lvcreate -L 512M vg_web -n lv_web3
+   31  sudo pvs
+   32  sudo fdisk -l
+   33  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web1
+   34  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web2
+   35  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web3
+   36  df -h
+   37  sudo pvs
+   38  ls
+   39  mkdir repogit
+   40  ls
+   41  cd repogit
+   42  git
+   43  git clone https://github.com/mvlassich2026/TP2_Vlassich_Matias_ArqSO
+   44  ls
+   45  cd TP2_Vlassich_Matias_ArqSO/
+   46  sudo pvs > pvs.txt
+   47  sudo vgs > vgs.txt
+   48  sudo lvs > lvs.txt
+   49  history > historial_lvm.txt
